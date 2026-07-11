@@ -1,0 +1,11 @@
+[package]
+name = "asic-s"
+version = "0.0.0"
+edition = "2024"
+description = "Build and parse ASiC-S containers"
+license = "Apache-2.0"
+homepage = "https://github.com/takakv/asic-s"
+repository = "https://github.com/takakv/asic-s"
+keywords = ["asic-s", "asics", "asic", "eidas"]
+
+[dependencies]
